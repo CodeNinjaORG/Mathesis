@@ -7,7 +7,8 @@ export class AppController {
 
   @Get()
   getHello(): string {
-    const PORT: number = typeof process.env.PORT === 'number' ? process.env.PORT : 5000; // ajari logic to handle the PORT environment variable correctly
+    const PORT: number =
+      typeof process.env.PORT === 'number' ? process.env.PORT : 5000;
     return this.appService.getHello(PORT);
   }
 }
